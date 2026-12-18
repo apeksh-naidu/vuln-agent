@@ -1,0 +1,56 @@
+/* ── Design tokens ────────────────────────────────────────────────── */
+:root {
+  --bg: #fafafa;
+  --bg-secondary: #f2f2f7;
+  --bg-tertiary: #e9e9ee;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --text-primary: #1c1c1e;
+  --text-secondary: #3a3a3c;
+  --text-muted: #8e8e93;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-light: rgba(0, 0, 0, 0.06);
+  --accent: #0071e3;
+  --accent-hover: #0063c9;
+  --header-accent: #7c3aed;
+  --status-idle: #8e8e93;
+  --running: #0071e3;
+  --success: #34c759;
+  --error: #ff3b30;
+  --warning: #ff9500;
+
+  /* Section colours */
+  --col-validation: #34c759;
+  --col-priority: #ff9500;
+  --col-impact: #ffd60a;
+  --col-downtime: #af52de;
+  --col-damage: #ff3b30;
+  --col-patch: #ff2d55;
+  --col-remediation: #1c1c1e;
+  --col-research: #5856d6;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.16);
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+}
+
+[data-theme='dark'] {
+  --bg: #000000;
+  --bg-secondary: #1c1c1e;
+  --bg-tertiary: #2c2c2e;
+  --bg-glass: rgba(28, 28, 30, 0.85);
+  --text-primary: #f5f5f7;
+  --text-secondary: #ebebf5;
+  --text-muted: #636366;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-light: rgba(255, 255, 255, 0.05);
+  --accent: #2997ff;
+  --accent-hover: #5aabff;
+  --header-accent: #eff3f4;
+  --col-remediation: #f5f5f7;
+  --col-research: #bf5af2;
+}
